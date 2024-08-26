@@ -793,7 +793,7 @@ div.WordSection1
 
 
 №№ пп | REST API | Примечания
--- | -- | --
+-- | -- | -- | -- | -- | -- |
 1 | 2 | 3 | 4 | 5 | 6
 1 | 1 | POST | /Adoptive_parent |   |  
   |   |   |   | /Data | Данные   усыновителя (chat_Id)
