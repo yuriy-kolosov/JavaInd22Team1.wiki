@@ -46,8 +46,7 @@ Telegram-бот предназначен для:
 - обеспечения взаимодействия клиентов с волонтерами приюта (при необходимости)
 ### REST API
 REST API применяется для обеспечения процесса администрирования приложения с помощью интернет-браузера
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -94,39 +93,39 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{vertical-align:middle;}
-.xl66
+.xl64
 	{mso-number-format:0;
 	vertical-align:middle;}
-.xl67
+.xl65
 	{mso-number-format:"\@";
 	vertical-align:middle;}
-.xl68
+.xl66
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	background:#DDEBF7;
 	mso-pattern:black none;}
-.xl69
+.xl67
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	background:#FCE4D6;
 	mso-pattern:black none;}
-.xl70
+.xl68
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	background:#E2EFDA;
 	mso-pattern:black none;}
-.xl71
+.xl69
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	background:#FFF2CC;
 	mso-pattern:black none;}
-.xl72
+.xl70
 	{mso-number-format:0;
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
@@ -135,7 +134,7 @@ td
 	border-left:1.0pt solid windowtext;
 	background:#DDEBF7;
 	mso-pattern:black none;}
-.xl73
+.xl71
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
@@ -144,10 +143,28 @@ td
 	border-left:.5pt solid windowtext;
 	background:#DDEBF7;
 	mso-pattern:black none;}
-.xl74
+.xl72
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#DDEBF7;
+	mso-pattern:black none;}
+.xl73
+	{mso-number-format:0;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:1.0pt solid windowtext;
+	background:#DDEBF7;
+	mso-pattern:black none;}
+.xl74
+	{mso-number-format:"\@";
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
@@ -158,7 +175,7 @@ td
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-bottom:none;
 	border-left:1.0pt solid windowtext;
 	background:#DDEBF7;
 	mso-pattern:black none;}
@@ -166,30 +183,12 @@ td
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
 	border-left:.5pt solid windowtext;
 	background:#DDEBF7;
 	mso-pattern:black none;}
 .xl77
-	{mso-number-format:0;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:none;
-	border-left:1.0pt solid windowtext;
-	background:#DDEBF7;
-	mso-pattern:black none;}
-.xl78
-	{mso-number-format:"\@";
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:none;
-	border-left:.5pt solid windowtext;
-	background:#DDEBF7;
-	mso-pattern:black none;}
-.xl79
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
@@ -198,7 +197,7 @@ td
 	border-left:.5pt solid windowtext;
 	background:#DDEBF7;
 	mso-pattern:black none;}
-.xl80
+.xl78
 	{mso-number-format:0;
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
@@ -207,19 +206,37 @@ td
 	border-left:1.0pt solid windowtext;
 	background:#FCE4D6;
 	mso-pattern:black none;}
-.xl81
+.xl79
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
+	background:#FCE4D6;
+	mso-pattern:black none;}
+.xl80
+	{mso-number-format:"\@";
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#FCE4D6;
+	mso-pattern:black none;}
+.xl81
+	{mso-number-format:0;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:1.0pt solid windowtext;
 	background:#FCE4D6;
 	mso-pattern:black none;}
 .xl82
 	{mso-number-format:"\@";
 	vertical-align:middle;
-	border-top:1.0pt solid windowtext;
+	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
@@ -230,7 +247,7 @@ td
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-bottom:1.0pt solid windowtext;
 	border-left:1.0pt solid windowtext;
 	background:#FCE4D6;
 	mso-pattern:black none;}
@@ -238,30 +255,12 @@ td
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	background:#FCE4D6;
 	mso-pattern:black none;}
 .xl85
-	{mso-number-format:0;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:1.0pt solid windowtext;
-	background:#FCE4D6;
-	mso-pattern:black none;}
-.xl86
-	{mso-number-format:"\@";
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:.5pt solid windowtext;
-	background:#FCE4D6;
-	mso-pattern:black none;}
-.xl87
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
@@ -270,7 +269,7 @@ td
 	border-left:.5pt solid windowtext;
 	background:#FCE4D6;
 	mso-pattern:black none;}
-.xl88
+.xl86
 	{mso-number-format:0;
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
@@ -279,19 +278,37 @@ td
 	border-left:1.0pt solid windowtext;
 	background:#E2EFDA;
 	mso-pattern:black none;}
-.xl89
+.xl87
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
+	background:#E2EFDA;
+	mso-pattern:black none;}
+.xl88
+	{mso-number-format:"\@";
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#E2EFDA;
+	mso-pattern:black none;}
+.xl89
+	{mso-number-format:0;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:1.0pt solid windowtext;
 	background:#E2EFDA;
 	mso-pattern:black none;}
 .xl90
 	{mso-number-format:"\@";
 	vertical-align:middle;
-	border-top:1.0pt solid windowtext;
+	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
@@ -302,7 +319,7 @@ td
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-bottom:1.0pt solid windowtext;
 	border-left:1.0pt solid windowtext;
 	background:#E2EFDA;
 	mso-pattern:black none;}
@@ -310,30 +327,12 @@ td
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	background:#E2EFDA;
 	mso-pattern:black none;}
 .xl93
-	{mso-number-format:0;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:1.0pt solid windowtext;
-	background:#E2EFDA;
-	mso-pattern:black none;}
-.xl94
-	{mso-number-format:"\@";
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:.5pt solid windowtext;
-	background:#E2EFDA;
-	mso-pattern:black none;}
-.xl95
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
@@ -342,7 +341,7 @@ td
 	border-left:.5pt solid windowtext;
 	background:#E2EFDA;
 	mso-pattern:black none;}
-.xl96
+.xl94
 	{mso-number-format:0;
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
@@ -351,19 +350,37 @@ td
 	border-left:1.0pt solid windowtext;
 	background:#FFF2CC;
 	mso-pattern:black none;}
-.xl97
+.xl95
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
+	background:#FFF2CC;
+	mso-pattern:black none;}
+.xl96
+	{mso-number-format:"\@";
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#FFF2CC;
+	mso-pattern:black none;}
+.xl97
+	{mso-number-format:0;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:1.0pt solid windowtext;
 	background:#FFF2CC;
 	mso-pattern:black none;}
 .xl98
 	{mso-number-format:"\@";
 	vertical-align:middle;
-	border-top:1.0pt solid windowtext;
+	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
@@ -374,7 +391,7 @@ td
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-bottom:1.0pt solid windowtext;
 	border-left:1.0pt solid windowtext;
 	background:#FFF2CC;
 	mso-pattern:black none;}
@@ -382,30 +399,12 @@ td
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	background:#FFF2CC;
 	mso-pattern:black none;}
 .xl101
-	{mso-number-format:0;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:1.0pt solid windowtext;
-	background:#FFF2CC;
-	mso-pattern:black none;}
-.xl102
-	{mso-number-format:"\@";
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:.5pt solid windowtext;
-	background:#FFF2CC;
-	mso-pattern:black none;}
-.xl103
 	{mso-number-format:"\@";
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
@@ -413,6 +412,23 @@ td
 	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	background:#FFF2CC;
+	mso-pattern:black none;}
+.xl102
+	{font-style:italic;
+	mso-number-format:"\@";
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#E2EFDA;
+	mso-pattern:black none;}
+.xl103
+	{font-style:italic;
+	mso-number-format:"\@";
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#E2EFDA;
 	mso-pattern:black none;}
 -->
 </style>
@@ -421,97 +437,60 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-1 | POST | /Adoptive_parent |   |  
+1 | POST | /user |   |  
 -- | -- | -- | -- | --
-  |   |   | /Data | Данные усыновителя   (chat_Id)
-  |   |   | /Docs | Документы усыновителя
   |   |   |   |  
-1 | PUT | /Adoptive_parent{adoptiveParentId} |   |  
-  |   |   | /Data | Данные усыновителя   (chat_Id)
-  |   |   | /Docs | Документы усыновителя
-1 | GET | /Adoptive_parent{adoptiveParentId} |   |  
-  |   |   | /Data | Данные усыновителя   (chat_Id)
-  |   |   | /Docs | Документы усыновителя
+  | PUT |   |   |  
   |   |   |   |  
-1 | GET | /Adoptive_parent |   |  
-  |   |   | /All | Список всех   усыновителей
+  | GET |   |   |  
   |   |   |   |  
-  | DELETE | /Adoptive_parent{adoptiveParentId} |   |  
-  |   |   |   | Удалить усыновителя   из списка
-2 | POST | /Animal |   |  
-  |   |   | /Age | Возраст животного
-  |   |   | /Breed | Порода животного
-  |   |   | /Features | Особенности (внешний   вид, повадки…)
-  |   |   | /Photo | Фото
+  | DELETE |   |   |  
   |   |   |   |  
-2 | PUT | /Animal{animalId} |   |  
-  |   |   | /Adoptive_parent_id | Уникальный номер   усыновителя (при наличии)
-  |   |   | /Adoption_status | Статус усыновления   (true = передано усыновителю)
-  |   |   | /Features | Особенности (внешний   вид, повадки…)
-  |   |   | /Photo | Фото
+2 | POST | /animal |   |  
   |   |   |   |  
-2 | GET | /Animal{animalId} |   |  
-  |   |   | /Adoptive_parent_id | Уникальный номер   усыновителя (при наличии)
-  |   |   | /Adoption_status | Статус усыновления   (true = передано усыновителю)
-  |   |   | /Age | Возраст животного
-  |   |   | /Breed | Порода животного
-  |   |   | /Id | Уникальный номер в   приюте
-  |   |   | /Features | Особенности (внешний   вид, повадки…)
-  |   |   | /Photo | Фото
+  | PUT |   |   |  
   |   |   |   |  
-2 | GET | /Animal |   |  
-  |   |   | /All | Список всех животных
+  | GET |   |   |  
   |   |   |   |  
-2 | GET | /Animal |   |  
-  |   |   | /All{animalType} | Список всех животных   указанного типа (кошек, собак…)
+  | DELETE |   |   |  
   |   |   |   |  
-2 | DELETE | /Animal{animalId} |   |  
-  |   |   |   | Удалить животное из   списка
-3 | POST | /Shelter |   |  
-  |   |   | /Address | Адрес, схема проезда
-  |   |   | /Contacts | Контакты
-  |   |   | /Rules | Правила усыновления
-  |   |   | /Type | Тип животных (кошки,   собаки…)
+3 | POST | /shelter |   |  
+  |   |   | id | Уникальный   идентификатор
+  |   |   | name | Наименование
+  |   |   | type | Тип животных (кошки,   собаки…)
+  |   |   | contacts | Контакты
+  |   |   | media_type | Тип файла схемы   размещения
+  |   |   | rules | Правила
+  |   |   | location_scheme | Схема размещения   (проезда)
   |   |   |   |  
-3 | PUT | /Shelter{shelterId} |   |  
-  |   |   | /Address | Адрес, схема проезда
-  |   |   | /Contacts | Контакты
-  |   |   | /Rules | Правила усыновления
-  |   |   | /Type | Тип животных (кошки,   собаки…)
+  | POST | /shelter/location{shelterId} |   |  
+  |   |   | location_scheme | Схема размещения   (проезда)
+  | PUT | /shelter{shelterId} |   |  
+  |   |   | id | Уникальный   идентификатор
+  |   |   | name | Наименование
+  |   |   | type | Тип животных (кошки,   собаки…)
+  |   |   | contacts | Контакты
+  |   |   | media_type | Тип файла схемы   размещения
+  |   |   | rules | Правила
+  |   |   | location_scheme | Схема размещения   (проезда)
   |   |   |   |  
-3 | GET | /Shelter{shelterId} |   |  
-  |   |   | /Address | Адрес, схема проезда
-  |   |   | /Contacts | Контакты
-  |   |   | /Rules | Правила усыновления
-  |   |   | /Type | Тип животных (кошки,   собаки…)
+  | GET | /shelter{shelterId} |   |  
   |   |   |   |  
-3 | GET | /Shelter |   |  
-  |   |   | /All | Список всех   усыновителей
+  | GET | /shelter |   |  
   |   |   |   |  
-3 | DELETE | /Shelter{shelterId} |   |  
-  |   |   |   | Удалить усыновителя   из списка
-4 | POST | /Volunteer |   |  
-  |   |   | /Data | Данные волонтера   (chat_Id)
-  |   |   | /Docs | Документы волонтера
+  | DELETE | /shelter{shelterId} |   |  
   |   |   |   |  
-4 | PUT | /Volunteer{volunteertId} |   |  
-  |   |   | /Data | Данные волонтера   (chat_Id)
-  |   |   | /Docs | Документы волонтера
-4 | GET | /Volunteer{volunteertId} |   |  
-  |   |   | /Data | Данные волонтера   (chat_Id)
-  |   |   | /Docs | Документы волонтера
+4 | POST | /volunteer |   |  
   |   |   |   |  
-4 | GET | /Volunteer |   |  
-  |   |   | /All | Список всех   волонтеров
+  | PUT |   |   |  
   |   |   |   |  
-4 | DELETE | /Volunteer{volunteertId} |   |  
-  |   |   |   | Удалить волонтера из   списка
+  | GET |   |   |  
+  |   |   |   |  
+  | DELETE |   |   |  
+  |   |   |   |  
 
 
 
 </body>
 
 </html>
-
-
-
