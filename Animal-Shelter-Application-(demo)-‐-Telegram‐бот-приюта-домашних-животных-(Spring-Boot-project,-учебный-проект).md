@@ -72,13 +72,13 @@ Telegram-бот предназначен для:
 ### Telegram Bot API
 Telegram Bot API применяется для ведения диалога с пользователем бота
 
-[Telegram Bot API Rel 1-05wiki.xlsx](https://github.com/user-attachments/files/16998498/Telegram.Bot.API.Rel.1-05wiki.xlsx)
+[Telegram Bot API Rel 1-06.xlsx](https://github.com/user-attachments/files/17003318/Telegram.Bot.API.Rel.1-06.xlsx)
 
 ### REST API
 REST API применяется для обеспечения процесса администрирования приложения с помощью интернет-браузера
 
-[Telegram Bot REST API Rel 1-04wiki.xlsx](https://github.com/user-attachments/files/16998596/Telegram.Bot.REST.API.Rel.1-04wiki.xlsx)
+[Telegram Bot REST API Rel 1-04.xlsx](https://github.com/user-attachments/files/17003320/Telegram.Bot.REST.API.Rel.1-04.xlsx)
 
 ### Диаграмма схемы базы данных animal_shelter
 
-![animal_shelter - public](https://github.com/user-attachments/assets/18c1caf5-ba6c-426f-be69-7a1a8653fb5a)
+![animal_shelter - public](https://github.com/user-attachments/assets/e0e62379-abef-4a92-b263-4b7699ff7234)
