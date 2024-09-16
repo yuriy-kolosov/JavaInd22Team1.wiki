@@ -77,8 +77,8 @@ Telegram Bot API применяется для ведения диалога с 
 ### REST API
 REST API применяется для обеспечения процесса администрирования приложения с помощью интернет-браузера
 
-[Telegram Bot REST API Rel 1-04.xlsx](https://github.com/user-attachments/files/17003320/Telegram.Bot.REST.API.Rel.1-04.xlsx)
+[Telegram Bot REST API Rel 1-05.xlsx](https://github.com/user-attachments/files/17011842/Telegram.Bot.REST.API.Rel.1-05.xlsx)
 
 ### Диаграмма схемы базы данных animal_shelter
 
-![animal_shelter - public](https://github.com/user-attachments/assets/e0e62379-abef-4a92-b263-4b7699ff7234)
+![animal_shelter - public - rel 2](https://github.com/user-attachments/assets/d9d00351-9987-412f-b311-8260918a63a6)
